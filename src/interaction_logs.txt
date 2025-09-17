@@ -1,0 +1,11 @@
+This log documents a sample conversation with the fine-tuned AI agent to demonstrate its functionality in checking machine status and booking.
+You: Is Machine free
+Agent: Please specify which machine (1-4).
+You: 3
+Agent: Sorry, I didn’t understand. You can ask about machine status or booking.
+You: Is Machine3 free
+Agent: ⏳ Machine 3 is busy. It will be free in 40 minutes.
+You: any other machine free
+Agent: Please specify which machine (1-4).
+You: is machine2 free
+Agent: ✅ Machine 2 is free right now.

@@ -1,0 +1,6 @@
+# Virtual environment folder
+my_project_env/
+
+# Operating System generated files
+.DS_Store
+Thumbs.db
